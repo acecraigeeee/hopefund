@@ -1,0 +1,756 @@
+{
+  "stats": {
+    "totalRaised": 48250000,
+    "totalDonors": 126540,
+    "campaignsFunded": 1284,
+    "volunteers": 8930,
+    "countries": 14,
+    "successRate": 0.87
+  },
+  "campaigns": [
+    {
+      "id": "c-1",
+      "title": "Rebuild Homes After Typhoon Odette",
+      "tagline": "Help 120 families in Cebu rebuild safe, storm-resilient homes.",
+      "category": "Disaster Relief",
+      "tags": [
+        "typhoon",
+        "housing",
+        "cebu",
+        "emergency"
+      ],
+      "location": "Cebu, Philippines",
+      "goal": 2500000,
+      "raised": 1875000,
+      "donors": 3421,
+      "deadline": "2026-09-30",
+      "featured": true,
+      "urgent": true,
+      "verified": true,
+      "organizer": {
+        "name": "Bayanihan Relief Network",
+        "type": "NGO"
+      },
+      "cover": {
+        "from": "#0ea5e9",
+        "to": "#0f766e",
+        "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=70",
+        "alt": "Construction workers standing on a building site with new foundations"
+      },
+      "story": [
+        "When Typhoon Odette made landfall, over 120 families in the coastal barangays of Cebu lost everything — homes, livelihoods, and the sense of safety they had built over decades. Today, many are still living in temporary shelters made of tarpaulin and salvaged wood.",
+        "HopeFund has partnered with Bayanihan Relief Network and local engineers to build storm-resilient core homes: concrete footings, typhoon-strapped roofing, and elevated floors. Each home costs roughly ₱20,800 in materials, with construction led by trained community volunteers.",
+        "Every peso is tracked and published in our transparency ledger. Donors receive photo updates as each home reaches its milestones — foundation, frame, roof, and turnover day."
+      ],
+      "milestones": [
+        {
+          "label": "Land clearing & permits",
+          "amount": 250000,
+          "done": true
+        },
+        {
+          "label": "First 30 homes",
+          "amount": 750000,
+          "done": true
+        },
+        {
+          "label": "60 homes complete",
+          "amount": 1500000,
+          "done": true
+        },
+        {
+          "label": "All 120 families housed",
+          "amount": 2500000,
+          "done": false
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-07-02",
+          "title": "Homes 61–72 turned over",
+          "body": "Twelve more families received their keys this week. Watch the turnover ceremony in our gallery."
+        },
+        {
+          "date": "2026-06-10",
+          "title": "Halfway there!",
+          "body": "We crossed 60 completed homes and ₱1.5M raised. Thank you to our 3,000+ donors."
+        },
+        {
+          "date": "2026-05-01",
+          "title": "Construction resumes after rains",
+          "body": "Crews are back on site. Materials for the next 20 homes have been delivered."
+        }
+      ],
+      "recentDonations": [
+        {
+          "name": "Maria S.",
+          "amount": 500,
+          "time": "2m ago"
+        },
+        {
+          "name": "Anonymous",
+          "amount": 10000,
+          "time": "18m ago",
+          "anonymous": true
+        },
+        {
+          "name": "Jerome T.",
+          "amount": 1200,
+          "time": "1h ago"
+        },
+        {
+          "name": "K. Villanueva",
+          "amount": 250,
+          "time": "3h ago"
+        },
+        {
+          "name": "Anonymous",
+          "amount": 5000,
+          "time": "5h ago",
+          "anonymous": true
+        }
+      ]
+    },
+    {
+      "id": "c-2",
+      "title": "Scholarships for 50 First-Gen College Students",
+      "tagline": "Full tuition, books, and allowance for bright students who are first in their family to attend college.",
+      "category": "Education",
+      "tags": [
+        "scholarship",
+        "students",
+        "education"
+      ],
+      "location": "Metro Manila, Philippines",
+      "goal": 1800000,
+      "raised": 1224000,
+      "donors": 2107,
+      "deadline": "2026-08-15",
+      "featured": true,
+      "urgent": false,
+      "verified": true,
+      "organizer": {
+        "name": "Iskolar ng Pag-asa Foundation",
+        "type": "Foundation"
+      },
+      "cover": {
+        "from": "#6366f1",
+        "to": "#0ea5e9",
+        "image": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1200&q=70",
+        "alt": "A student walking between tall shelves of books in a library"
+      },
+      "story": [
+        "For thousands of talented Filipino students, a college acceptance letter is both a dream and a heartbreak — because tuition is simply out of reach. This campaign funds full scholarships for 50 first-generation college students for Academic Year 2026–2027.",
+        "Each scholarship covers tuition, books, a monthly stipend, and a laptop. Scholars are matched with volunteer mentors from our partner companies and commit to community service hours each semester.",
+        "93% of our past scholars graduated on time, and 100% found employment within six months of graduation. Your donation doesn't just fund a degree — it changes a family's trajectory for generations."
+      ],
+      "milestones": [
+        {
+          "label": "First 10 scholars funded",
+          "amount": 360000,
+          "done": true
+        },
+        {
+          "label": "25 scholars funded",
+          "amount": 900000,
+          "done": true
+        },
+        {
+          "label": "All 50 scholars funded",
+          "amount": 1800000,
+          "done": false
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-07-05",
+          "title": "Meet our newest scholars",
+          "body": "34 scholars have now been selected. Read their stories on our updates page."
+        },
+        {
+          "date": "2026-06-01",
+          "title": "Corporate match unlocked",
+          "body": "TechBridge Corp. will match every donation this month, peso for peso!"
+        }
+      ],
+      "recentDonations": [
+        {
+          "name": "Anonymous",
+          "amount": 2500,
+          "time": "10m ago",
+          "anonymous": true
+        },
+        {
+          "name": "Paolo R.",
+          "amount": 1000,
+          "time": "45m ago"
+        },
+        {
+          "name": "Grace L.",
+          "amount": 36000,
+          "time": "2h ago"
+        }
+      ]
+    },
+    {
+      "id": "c-3",
+      "title": "Mobile Clinic for Remote Mountain Villages",
+      "tagline": "Bring doctors, medicine, and check-ups to 18 far-flung sitios in the Cordilleras.",
+      "category": "Medical",
+      "tags": [
+        "healthcare",
+        "rural",
+        "clinic"
+      ],
+      "location": "Benguet, Philippines",
+      "goal": 3200000,
+      "raised": 980000,
+      "donors": 1543,
+      "deadline": "2026-11-20",
+      "featured": true,
+      "urgent": false,
+      "verified": true,
+      "organizer": {
+        "name": "Doctors of the Highlands",
+        "type": "NGO"
+      },
+      "cover": {
+        "from": "#10b981",
+        "to": "#065f46",
+        "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=70",
+        "alt": "A doctor in a white coat with a stethoscope using a phone"
+      },
+      "story": [
+        "In the mountain sitios of Benguet, the nearest doctor can be a six-hour hike away. Preventable illnesses go untreated, and expectant mothers give birth without medical care.",
+        "This campaign funds a fully-equipped 4x4 mobile clinic — staffed by volunteer doctors and nurses — that will visit 18 remote villages on a rotating monthly schedule, serving an estimated 12,000 residents.",
+        "Funds cover the vehicle, medical equipment, a year of medicine and supplies, and fuel. Operating costs after year one are covered by our LGU partnership."
+      ],
+      "milestones": [
+        {
+          "label": "Vehicle down payment",
+          "amount": 800000,
+          "done": true
+        },
+        {
+          "label": "Medical equipment",
+          "amount": 1800000,
+          "done": false
+        },
+        {
+          "label": "One year of medicine",
+          "amount": 3200000,
+          "done": false
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-06-28",
+          "title": "Vehicle secured!",
+          "body": "The 4x4 base vehicle has been purchased and is being outfitted."
+        }
+      ],
+      "recentDonations": [
+        {
+          "name": "Dr. A. Fernandez",
+          "amount": 20000,
+          "time": "1h ago"
+        },
+        {
+          "name": "Anonymous",
+          "amount": 500,
+          "time": "4h ago",
+          "anonymous": true
+        }
+      ]
+    },
+    {
+      "id": "c-4",
+      "title": "Feed 1,000 Children Daily for a School Year",
+      "tagline": "Nutritious lunches for undernourished public school students in Tondo.",
+      "category": "Food Security",
+      "tags": [
+        "feeding",
+        "children",
+        "nutrition"
+      ],
+      "location": "Tondo, Manila",
+      "goal": 1500000,
+      "raised": 1425000,
+      "donors": 4886,
+      "deadline": "2026-08-01",
+      "featured": false,
+      "urgent": true,
+      "verified": true,
+      "organizer": {
+        "name": "Lusog Bata PH",
+        "type": "NGO"
+      },
+      "cover": {
+        "from": "#f59e0b",
+        "to": "#dc2626",
+        "image": "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1200&q=70",
+        "alt": "Volunteers unloading boxes of donated food from a truck"
+      },
+      "story": [
+        "One in three children in Tondo's public elementary schools shows signs of undernourishment — and hungry children can't learn. Our community kitchens serve hot, dietitian-planned lunches every school day.",
+        "₱15 feeds one child for a day. ₱3,000 feeds a child for the entire school year. Meals are cooked by parent volunteers, creating jobs and ownership within the community itself.",
+        "After two years of the program, participating schools report a 40% drop in absenteeism and significantly improved test scores."
+      ],
+      "milestones": [
+        {
+          "label": "Kitchen equipment",
+          "amount": 300000,
+          "done": true
+        },
+        {
+          "label": "First semester funded",
+          "amount": 750000,
+          "done": true
+        },
+        {
+          "label": "Full school year funded",
+          "amount": 1500000,
+          "done": false
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-07-08",
+          "title": "95% funded — final push!",
+          "body": "We're ₱75,000 away from feeding all 1,000 children for the full school year."
+        }
+      ],
+      "recentDonations": [
+        {
+          "name": "Bea M.",
+          "amount": 3000,
+          "time": "5m ago"
+        },
+        {
+          "name": "Anonymous",
+          "amount": 15,
+          "time": "22m ago",
+          "anonymous": true
+        },
+        {
+          "name": "Carlos D.",
+          "amount": 750,
+          "time": "1h ago"
+        }
+      ]
+    },
+    {
+      "id": "c-5",
+      "title": "Plant 100,000 Mangroves in Palawan",
+      "tagline": "Restore coastal ecosystems and protect fishing communities from storm surges.",
+      "category": "Environment",
+      "tags": [
+        "mangroves",
+        "climate",
+        "coastal"
+      ],
+      "location": "Palawan, Philippines",
+      "goal": 1200000,
+      "raised": 456000,
+      "donors": 987,
+      "deadline": "2026-12-31",
+      "featured": false,
+      "urgent": false,
+      "verified": true,
+      "organizer": {
+        "name": "Blue Carbon Collective",
+        "type": "NGO"
+      },
+      "cover": {
+        "from": "#22c55e",
+        "to": "#0d9488",
+        "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=70",
+        "alt": "Hands cradling a young green seedling in dark soil"
+      },
+      "story": [
+        "Mangrove forests are the Philippines' natural sea walls — absorbing storm surges, sheltering fish nurseries, and capturing carbon at rates far beyond rainforests. Palawan has lost 40% of its mangrove cover in 30 years.",
+        "₱12 plants and nurtures one mangrove seedling to maturity, with local fisherfolk paid as stewards to monitor survival for three years. Our past sites have achieved 85% seedling survival.",
+        "Each donor receives GPS coordinates of their grove and annual drone photos of its growth."
+      ],
+      "milestones": [
+        {
+          "label": "Nursery established",
+          "amount": 200000,
+          "done": true
+        },
+        {
+          "label": "50,000 seedlings planted",
+          "amount": 600000,
+          "done": false
+        },
+        {
+          "label": "Full 100,000 restoration",
+          "amount": 1200000,
+          "done": false
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-06-15",
+          "title": "38,000 seedlings in the ground",
+          "body": "The June planting brigade — 200 volunteers strong — planted 9,000 seedlings in one weekend."
+        }
+      ],
+      "recentDonations": [
+        {
+          "name": "EcoTeam PH",
+          "amount": 12000,
+          "time": "3h ago"
+        },
+        {
+          "name": "Hannah W.",
+          "amount": 600,
+          "time": "6h ago"
+        }
+      ]
+    },
+    {
+      "id": "c-6",
+      "title": "Rescue & Rehome 300 Street Animals",
+      "tagline": "Medical care, shelter, and forever homes for abandoned cats and dogs.",
+      "category": "Animals",
+      "tags": [
+        "animals",
+        "rescue",
+        "adoption"
+      ],
+      "location": "Quezon City, Philippines",
+      "goal": 900000,
+      "raised": 512000,
+      "donors": 1876,
+      "deadline": "2026-10-15",
+      "featured": false,
+      "urgent": false,
+      "verified": true,
+      "organizer": {
+        "name": "Paws of Hope Sanctuary",
+        "type": "Shelter"
+      },
+      "cover": {
+        "from": "#f97316",
+        "to": "#b45309",
+        "image": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1200&q=70",
+        "alt": "Two rescued dogs running along a dirt road at sunset"
+      },
+      "story": [
+        "Every month, dozens of injured and abandoned animals arrive at our sanctuary gates. This campaign funds veterinary care, vaccinations, spay/neuter surgeries, food, and adoption drives for 300 rescues this year.",
+        "₱1,500 covers a full rescue package for one animal: treatment, vaccines, sterilization, and microchipping. Our adoption events have placed over 1,100 animals in loving homes since 2022."
+      ],
+      "milestones": [
+        {
+          "label": "Clinic supplies restocked",
+          "amount": 150000,
+          "done": true
+        },
+        {
+          "label": "150 animals treated",
+          "amount": 450000,
+          "done": true
+        },
+        {
+          "label": "300 animals rescued",
+          "amount": 900000,
+          "done": false
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-07-01",
+          "title": "Adoption fair: 43 animals rehomed!",
+          "body": "Our biggest adoption day yet. See the photo gallery of new families."
+        }
+      ],
+      "recentDonations": [
+        {
+          "name": "Cat Dad Miguel",
+          "amount": 1500,
+          "time": "30m ago"
+        },
+        {
+          "name": "Anonymous",
+          "amount": 300,
+          "time": "2h ago",
+          "anonymous": true
+        }
+      ]
+    },
+    {
+      "id": "c-7",
+      "title": "Solar Power for an Off-Grid Island School",
+      "tagline": "Give 340 students on Isla Verde electricity, fans, and computer access for the first time.",
+      "category": "Community",
+      "tags": [
+        "solar",
+        "school",
+        "island"
+      ],
+      "location": "Batangas, Philippines",
+      "goal": 850000,
+      "raised": 289000,
+      "donors": 654,
+      "deadline": "2026-09-01",
+      "featured": false,
+      "urgent": false,
+      "verified": true,
+      "organizer": {
+        "name": "Liwanag Islands Project",
+        "type": "NGO"
+      },
+      "cover": {
+        "from": "#eab308",
+        "to": "#f97316",
+        "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=70",
+        "alt": "Rows of solar panels in a grassy field under a blue sky"
+      },
+      "story": [
+        "Isla Verde Elementary has never had electricity. Classes end when the light fades, and students have never used a computer. A 15kW solar installation with battery storage will power lights, fans, and a 20-unit computer lab.",
+        "The system is maintained by trained community members and doubles as a charging station and emergency power hub for the whole island during typhoons."
+      ],
+      "milestones": [
+        {
+          "label": "Engineering survey",
+          "amount": 100000,
+          "done": true
+        },
+        {
+          "label": "Panels & batteries",
+          "amount": 600000,
+          "done": false
+        },
+        {
+          "label": "Computer lab",
+          "amount": 850000,
+          "done": false
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-06-20",
+          "title": "Site survey complete",
+          "body": "Engineers have finalized the design — installation can begin at 70% funding."
+        }
+      ],
+      "recentDonations": [
+        {
+          "name": "R. Santos",
+          "amount": 5000,
+          "time": "1h ago"
+        },
+        {
+          "name": "Anonymous",
+          "amount": 850,
+          "time": "7h ago",
+          "anonymous": true
+        }
+      ]
+    },
+    {
+      "id": "c-8",
+      "title": "Safe Spaces for Children of OFWs",
+      "tagline": "After-school care, counseling, and mentorship for kids growing up with parents abroad.",
+      "category": "Children",
+      "tags": [
+        "children",
+        "ofw",
+        "mental-health"
+      ],
+      "location": "Iloilo, Philippines",
+      "goal": 1100000,
+      "raised": 341000,
+      "donors": 743,
+      "deadline": "2026-10-30",
+      "featured": false,
+      "urgent": false,
+      "verified": false,
+      "organizer": {
+        "name": "Anak ng Bayani Center",
+        "type": "Community Org"
+      },
+      "cover": {
+        "from": "#ec4899",
+        "to": "#8b5cf6",
+        "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=70",
+        "alt": "A group of children smiling and making peace signs"
+      },
+      "story": [
+        "Over 2 million Filipino children grow up with at least one parent working overseas. Many face loneliness, academic struggles, and vulnerability without daily parental guidance.",
+        "This campaign funds two community centers offering supervised after-school programs, licensed counselors, video-call rooms for family time, and trained mentors — serving 400 children in Iloilo."
+      ],
+      "milestones": [
+        {
+          "label": "First center renovated",
+          "amount": 400000,
+          "done": false
+        },
+        {
+          "label": "Staff & counselors (1 yr)",
+          "amount": 800000,
+          "done": false
+        },
+        {
+          "label": "Second center opened",
+          "amount": 1100000,
+          "done": false
+        }
+      ],
+      "updates": [],
+      "recentDonations": [
+        {
+          "name": "J. Mercado",
+          "amount": 2000,
+          "time": "4h ago"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "e-1",
+      "title": "Coastal Cleanup & Mangrove Planting Brigade",
+      "date": "2026-07-26",
+      "time": "6:00 AM – 12:00 PM",
+      "location": "Brgy. San Pedro, Palawan",
+      "category": "Environment",
+      "spots": 200,
+      "registered": 164,
+      "icon": "waves",
+      "description": "Join 200 volunteers for a morning of coastal cleanup followed by mangrove seedling planting. Breakfast, gloves, and transport from Puerto Princesa provided. Earn 6 volunteer hours + digital certificate."
+    },
+    {
+      "id": "e-2",
+      "title": "HopeFund Charity Fun Run 2026",
+      "date": "2026-08-09",
+      "time": "5:00 AM – 9:00 AM",
+      "location": "BGC, Taguig",
+      "category": "Fundraiser",
+      "spots": 1500,
+      "registered": 1122,
+      "icon": "medal",
+      "description": "3K / 5K / 10K categories. Every registration funds 20 school meals. Race kit includes shirt, bib with QR check-in, and finisher medal."
+    },
+    {
+      "id": "e-3",
+      "title": "Build Day: Cebu Housing Project",
+      "date": "2026-08-22",
+      "time": "7:00 AM – 4:00 PM",
+      "location": "Cebu City",
+      "category": "Disaster Relief",
+      "spots": 80,
+      "registered": 71,
+      "icon": "hammer",
+      "description": "Hands-on construction day with our engineering team. No experience needed — training provided on site. Lunch included. Earn 8 volunteer hours."
+    },
+    {
+      "id": "e-4",
+      "title": "Scholars' Mentorship Kickoff",
+      "date": "2026-09-05",
+      "time": "1:00 PM – 5:00 PM",
+      "location": "Makati (Hybrid)",
+      "category": "Education",
+      "spots": 120,
+      "registered": 58,
+      "icon": "graduation-cap",
+      "description": "Meet your mentee! Orientation for volunteer mentors matched with first-gen college scholars. Attend in person or via video call."
+    },
+    {
+      "id": "e-5",
+      "title": "Paws of Hope Grand Adoption Fair",
+      "date": "2026-09-19",
+      "time": "10:00 AM – 6:00 PM",
+      "location": "UP Town Center, QC",
+      "category": "Animals",
+      "spots": 60,
+      "registered": 33,
+      "icon": "paw-print",
+      "description": "Volunteer as an adoption counselor, handler, or booth staff. Help 50+ rescued animals meet their forever families."
+    }
+  ],
+  "leaderboard": [
+    {
+      "name": "Andrea Reyes",
+      "hours": 342,
+      "events": 41,
+      "badge": "Platinum Heart"
+    },
+    {
+      "name": "Miguel Tan",
+      "hours": 297,
+      "events": 36,
+      "badge": "Platinum Heart"
+    },
+    {
+      "name": "Sofia Lim",
+      "hours": 251,
+      "events": 29,
+      "badge": "Gold Heart"
+    },
+    {
+      "name": "Joshua Cruz",
+      "hours": 208,
+      "events": 25,
+      "badge": "Gold Heart"
+    },
+    {
+      "name": "Bianca Santos",
+      "hours": 176,
+      "events": 22,
+      "badge": "Silver Heart"
+    },
+    {
+      "name": "Rafael Gomez",
+      "hours": 149,
+      "events": 19,
+      "badge": "Silver Heart"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "I donated ₱500 to the typhoon rebuild and got photo updates as 'my' house went up. I've never felt this connected to where my money goes.",
+      "name": "Camille V.",
+      "role": "Donor since 2024"
+    },
+    {
+      "quote": "HopeFund's transparency ledger changed everything for us. Donors trust us more, and our campaign funded 3x faster than on other platforms.",
+      "name": "Fr. Dominic A.",
+      "role": "Campaign Organizer"
+    },
+    {
+      "quote": "342 volunteer hours later, I've built homes, planted mangroves, and mentored two scholars. The scheduling and certificates make it so easy.",
+      "name": "Andrea R.",
+      "role": "Top Volunteer 2025"
+    }
+  ],
+  "stories": [
+    {
+      "title": "From Tent City to Turnover Day",
+      "excerpt": "Eight months after losing everything to Typhoon Odette, the Dela Cruz family received the keys to a storm-resilient home built by 3,400 donors and 200 volunteers.",
+      "impact": "72 homes built",
+      "icon": "home"
+    },
+    {
+      "title": "The First Graduate in Her Family",
+      "excerpt": "Scholar Jenalyn Mabute graduated cum laude in Civil Engineering — and now volunteers as a mentor for the next batch of first-gen scholars.",
+      "impact": "217 scholars funded",
+      "icon": "graduation-cap"
+    },
+    {
+      "title": "A Village Sees at Night",
+      "excerpt": "Sitio Kalinaw's solar microgrid, funded by 890 donors, now powers 60 homes, a school, and a health station that stores vaccines for the first time.",
+      "impact": "1,200 lives changed",
+      "icon": "lightbulb"
+    }
+  ],
+  "partners": [
+    "TechBridge Corp",
+    "AgriBank PH",
+    "Lakbay Airlines",
+    "MegaMart",
+    "Solaria Energy",
+    "PBC Media"
+  ]
+}

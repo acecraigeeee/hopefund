@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, sans-serif;
+
+  /* Brand — soft green */
+  --color-brand-50: #f0faf4;
+  --color-brand-100: #dcf5e6;
+  --color-brand-200: #bbe9cf;
+  --color-brand-300: #8ad7ae;
+  --color-brand-400: #52bd86;
+  --color-brand-500: #2ba168;
+  --color-brand-600: #1d8253;
+  --color-brand-700: #196845;
+  --color-brand-800: #175338;
+  --color-brand-900: #14442f;
+
+  /* Warm beige */
+  --color-sand-50: #faf9f6;
+  --color-sand-100: #f4f1ea;
+  --color-sand-200: #e8e2d4;
+  --color-sand-300: #d8cdb7;
+
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 1.875rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-sand-50 text-neutral-900 antialiased dark:bg-[#0c110e] dark:text-neutral-100;
+  font-feature-settings: "cv02", "cv03";
+}
+
+/* Ambient aurora backdrop */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(50rem 34rem at 85% -8%, rgba(14, 165, 233, 0.1), transparent 60%),
+    radial-gradient(44rem 30rem at -10% 25%, rgba(43, 161, 104, 0.1), transparent 60%),
+    radial-gradient(40rem 28rem at 60% 110%, rgba(43, 161, 104, 0.07), transparent 60%);
+}
+
+.dark body::before {
+  background:
+    radial-gradient(50rem 34rem at 85% -8%, rgba(14, 165, 233, 0.07), transparent 60%),
+    radial-gradient(44rem 30rem at -10% 25%, rgba(43, 161, 104, 0.08), transparent 60%),
+    radial-gradient(40rem 28rem at 60% 110%, rgba(43, 161, 104, 0.05), transparent 60%);
+}
+
+/* Glassmorphism surfaces */
+.glass {
+  @apply border border-white/60 bg-white/65 backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.06];
+}
+
+.glass-strong {
+  @apply border border-white/70 bg-white/85 backdrop-blur-2xl dark:border-white/10 dark:bg-[#131a16]/85;
+}
+
+.card {
+  @apply border border-white/60 bg-white/65 backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.06] rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.05)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.3)] transition-[box-shadow,border-color] duration-300;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-br from-brand-500 to-brand-700 px-6 py-3 font-semibold text-white shadow-lg shadow-brand-600/30 transition hover:shadow-xl hover:shadow-brand-600/40 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 active:scale-[0.98];
+}
+
+.btn-secondary {
+  @apply border border-white/60 bg-white/65 backdrop-blur-xl inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-neutral-800 transition hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 active:scale-[0.98] dark:border-white/10 dark:bg-white/10 dark:text-neutral-100 dark:hover:bg-white/10;
+}
+
+.input {
+  @apply w-full rounded-2xl border border-neutral-200 bg-white/80 px-4 py-3 text-neutral-900 placeholder-neutral-400 outline-none transition focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 dark:border-white/10 dark:bg-white/5 dark:text-neutral-100 dark:placeholder-neutral-500;
+}
+
+.chip {
+  @apply inline-flex cursor-pointer items-center rounded-full border border-neutral-200 bg-white/70 px-4 py-1.5 text-sm font-medium text-neutral-600 transition hover:border-brand-400 hover:text-brand-700 dark:border-white/10 dark:bg-white/5 dark:text-neutral-300 dark:hover:text-brand-300;
+}
+
+.chip-active {
+  @apply border-brand-600 bg-brand-600 text-white hover:text-white dark:border-brand-500 dark:bg-brand-600;
+}
+
+::selection {
+  background: var(--color-brand-200);
+  color: var(--color-brand-900);
+}
+
+.dark ::selection {
+  background: var(--color-brand-800);
+  color: var(--color-brand-100);
+}
